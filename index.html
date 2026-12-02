@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ding Wang's personal and research website">
+  <title>Ding Wang | Personal Website</title>
+
+  <style>
+    :root {
+      --ink: #222;
+      --muted: #555;
+      --link: #0759a5;
+      --background: #fff;
+      --soft: #f3f6f9;
+      --border: #d9e0e7;
+      --width: 860px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--background);
+      font: 17px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+
+    header, main, footer {
+      width: min(var(--width), calc(100% - 40px));
+      margin-inline: auto;
+    }
+
+    header {
+      padding: 48px 0 28px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2rem, 6vw, 3rem);
+      line-height: 1.15;
+    }
+
+    .subtitle {
+      margin: 10px 0 0;
+      color: var(--muted);
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin-top: 20px;
+    }
+
+    a {
+      color: var(--link);
+    }
+
+    main {
+      padding: 14px 0 40px;
+    }
+
+    section {
+      padding: 22px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.45rem;
+    }
+
+    .publication-list {
+      padding-left: 22px;
+    }
+
+    .publication-list li {
+      margin: 0 0 14px;
+    }
+
+    .note {
+      padding: 12px 16px;
+      background: var(--soft);
+      border-radius: 8px;
+    }
+
+    footer {
+      padding: 20px 0 36px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Ding Wang</h1>
+    <p class="subtitle">Your role, department, or affiliation</p>
+
+    <nav aria-label="Main navigation">
+      <a href="#bio">Bio</a>
+      <a href="#research">Research Interests</a>
+      <a href="#publications">Publications</a>
+      <a href="mailto:your.email@example.com">Email</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="bio">
+      <h2>Bio</h2>
+      <p>
+        I am currently pursuing an M.S.E. in Applied Mathematics and Statistics 
+        at the Johns Hopkins University Whiting School of Engineering. 
+        My research interests include optimization, probability, and the theory of machine learning.
+        I earned a Bachelor of Science in Mathematics from the University of Washington, Seattle.
+      </p>
+      <p>
+        Email: <!--<a href="mailto:your.email@example.com">your.email@example.com</a>
+        <!-- Optional: add links to your CV, LinkedIn, or GitHub profile. -->
+      </p>
+    </section>
+
+    <section id="research">
+      <h2>Research Interests</h2>
+      <p>
+        I am interested in improving the sampling efficiency of diffusion models 
+        and developing theoretical guarantees on their computational complexity.
+      </p>
+      <ul>
+        <li>Sampling efficiency in diffusion models</li>
+        <li>Theoretical analysis of diffusion models</li>
+        <li>Optimization, probability, and machine learning theory</li>
+      </ul>
+    </section>
+
+    <section id="publications">
+      <h2>Publications</h2>
+      <!--<p class="note">Add your publications below. Remove this note when ready.</p>-->
+
+      <ol class="publication-list">
+        <li>
+          <strong>Ding Wang</strong>, Guiguang Ding.
+          <a href="https://doi.org/10.3390/math14224221">
+            “Improving Sampling Efficiency in Diffusion Models: Degradation-Aware Adaptive Diffusion Sampling and Uncertainty Modeling for Single-Image Dehazing”
+          </a>.
+          <em>Mathematics</em>, 14(22), 4221, 2026.
+        </li>
+        <li>
+          Fengzhi Lyu, <strong>Ding Wang</strong>, Ming Yang, Junmei Liu, Ge Chen, Lin Qin, Debao Yi, Guangyang Liu, Donghui Xu.
+          <a href="https://doi.org/10.1016/j.cis.2026.104104">
+            “Nanoliposomes for food preservation: An interfacial perspective on antimicrobial mechanisms and next-generation intelligent packaging strategies”
+          </a>.
+          <em>Advances in Colloid and Interface Science</em>, Volume 360, 104104, February 2027.
+        </li>
+        <li>
+          Haotong Wang, Jun Du, <strong>Ding Wang</strong>, Chunxiao Jiang, Jintao Wang, Zhu Han.
+          <a href="https://doi.org/10.1109/TNSE.2026.3752269">
+            “Distributed World Model Enhanced Mixture of Experts for Resource Allocation in Space–Air–Ground–Sea Integrated Networks”
+          </a>.
+          <em>IEEE Transactions on Network Science and Engineering</em>, vol. 13, pp. 12674–12690, 2026.
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Ding Wang · Hosted with GitHub Pages</p>
+  </footer>
+</body>
+</html>
